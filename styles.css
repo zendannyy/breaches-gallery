@@ -1,0 +1,120 @@
+:root {
+  --color-canvas: #faf8f5;
+  --color-ink: #292524;
+  --color-script: #475569;
+  --color-aof: #b45309;
+  --focus-ring: #b45309;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  border-radius: 0.5rem;
+  background-color: #1c1917;
+  color: #faf8f5;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 300px;
+  max-height: 380px;
+}
+
+.chart-container--wide {
+  max-width: 900px;
+}
+
+.chart-container--tall {
+  height: 360px;
+  max-height: 400px;
+}
+
+@media (min-width: 768px) {
+  .chart-container:not(.chart-container--tall) {
+    height: 330px;
+  }
+}
+
+.active-nav {
+  color: #1c1917;
+  border-bottom: 2px solid var(--color-aof);
+}
+
+.tab-active {
+  background-color: #292524;
+  color: #faf8f5;
+}
+
+.fade-in {
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.sortable-th {
+  cursor: pointer;
+}
+
+.sortable-th:hover,
+.sortable-th:focus-visible {
+  color: #1c1917;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade-in {
+    animation: none;
+  }
+}
