@@ -1,0 +1,19 @@
+## Breach Gallery 
+
+An attempt at giving an overview of the madness in Cybersecurity of the last 2 years. 
+We know vulnerabilities skyrockedted this year (albeit many of them low-severity)
+Did the breaches really go parabolic in late 2026? 
+Let's take a look 
+
+
+## Definitions 
+Now, people can interchanebaly use the word breach and incident. 
+But going off of the Verizon Data Breach Report, their definition of a breach is the following 
+"An incident that results in confirmed disclosure, not just potential exposure." That's largely what we'll stick with. 
+Verizon analyzed 22,000 data breaches over the course of Nov 2024 – Oct 2025)
+
+This gives us an idea of scale.
+
+- For a high-level overview, see the top numbers 
+- For a lookback and trends see the chart for Year-over-year comparison showing the contrast between 2025 & 2026.
+- And for a closer look at some of these breaches (20 of them) see the Unified Breach Reference Table
