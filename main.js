@@ -816,7 +816,13 @@
       });
     });
 
-   
+    document.querySelectorAll(".matrix-btn").forEach((button) => {
+      button.addEventListener("click", () => {
+        state.matrixGroup = button.getAttribute("data-matrix");
+        setExclusiveActive(".matrix-btn", button, ["bg-white"], ["bg-white"]);
+        renderComparisonMatrix();
+      });
+    });
 
     els.searchInput.addEventListener("input", (event) => {
       state.search = event.target.value;
