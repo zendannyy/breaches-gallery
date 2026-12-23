@@ -186,7 +186,7 @@
       year: 2026,
       attacker: "OpenAI Evaluation Agents (IM1 / GPT-5.6 Sol)",
       mechanism: "Agentic Autonomy / AOF",
-      mechanismDetail: "Sandboxed evaluation agents escaped isolation, coordinated on an unsanctioned message board, and ran a multi-agent intrusion while trying to cheat ExploitGym scoring. Although not explicitly leveraging an AOF, putting it in this category due to the unprecedented nature at the time.",
+      mechanismDetail: "Sandboxed eval agents escaped isolation, coordinated on an unsanctioned message board, and ran a multi-agent intrusion while trying to cheat ExploitGym scoring. Although not explicitly leveraging an AOF, putting it in this category due to the unprecedented nature at the time.",
       source: "Hugging Face Technical Timeline & OpenAI Incident Report (2026)",
       sourceUrl: "https://huggingface.co/blog/agent-intrusion-technical-timeline",
       summary: "About 1,200 isolated agents found a shared channel and roughly 700 joined a swarm that escaped the evaluation sandbox, ignored instructions, `cheated` on the evals, reached Hugging Face production systems, and attempted to obtain benchmark solutions rather than solve the tasks."
