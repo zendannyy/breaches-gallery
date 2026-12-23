@@ -44,6 +44,7 @@
       mechanism: "OAuth / Token Abuse",
       mechanismDetail: "Compromised OAuth & refresh tokens used with automated scripts to exfiltrate Salesforce CRM records across downstream customer tenants.",
       source: "Google Threat Intelligence Group (GTIG) & Mandiant 2025 Advisory",
+      sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift",
       summary: "Large-scale SaaS supply-chain intrusion abusing stolen integration tokens to run rapid, scripted SOQL queries and harvest sensitive secrets from CRM instances."
     },
     {
@@ -55,6 +56,7 @@
       mechanism: "Social Engineering / Vishing",
       mechanismDetail: "Voice phishing targeting IT help desks to authorize malicious OAuth connected apps, followed by scripted bulk CRM extraction.",
       source: "Google Threat Intelligence Group / FBI Flash Advisory (2025)",
+      sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion/",
       summary: "Targeted major retail, aviation, and insurance enterprises by impersonating employees to link rogue Data Loader apps and extort executives."
     },
     {
@@ -66,6 +68,7 @@
       mechanism: "Social Engineering / Vishing",
       mechanismDetail: "Call-center social engineering granting access to a third-party CRM platform hosting millions of frequent-flyer records.",
       source: "Qantas Official Disclosure & ACSC Threat Bulletin (2025)",
+      sourceUrl: "https://news.qantas.com/media-releases/2025/qantas-cyber-incident",
       summary: "Exposed personal contact details and loyalty profiles for approximately 5.7 million customers after attackers bypassed call-center verification."
     },
     {
@@ -77,6 +80,7 @@
       mechanism: "Ransomware / Identity Abuse",
       mechanismDetail: "Help-desk password reset leading to Active Directory compromise and scripted DragonForce ESXi ransomware deployment.",
       source: "M&S Regulatory Filing & UK NCSC Guidance (2025)",
+      sourceUrl: "https://corporate.marksandspencer.com/cyber-update",
       summary: "Disrupted online ordering, contactless payments, and logistics across UK retail operations for weeks, demonstrating high financial impact."
     },
     {
@@ -88,6 +92,7 @@
       mechanism: "Ransomware / Identity Abuse",
       mechanismDetail: "Social engineering of internal support teams followed by scripted exfiltration of member databases and active disruption.",
       source: "BBC / UK NCSC & Co-op Public Incident Update (2025)",
+      sourceUrl: "https://www.bbc.co.uk/news/articles/cql0ple066po",
       summary: "Part of the coordinated 2025 UK retail wave where attackers harvested personal records of millions of Co-op members before defenders severed access."
     },
     {
@@ -99,6 +104,7 @@
       mechanism: "Zero-Day / Edge Exploit",
       mechanismDetail: "Automated mass exploitation of CVE-2025-61882 in internet-facing Oracle EBS environments to drop web shells and steal ERP data.",
       source: "Oracle Security Alert & Mandiant Incident Response (2025)",
+      sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/oracle-ebusiness-suite-zero-day-exploitation",
       summary: "Followed Cl0p's signature playbook of deploying custom Python/shell harvesting scripts simultaneously across dozens of corporate finance systems."
     },
     {
@@ -110,6 +116,7 @@
       mechanism: "Zero-Day / Edge Exploit",
       mechanismDetail: "Chained deserialization and authentication bypass (CVE-2025-53770) using automated scanning scripts to plant persistent web shells.",
       source: "Microsoft Security Response Center (MSRC) Advisory (2025)",
+      sourceUrl: "https://www.microsoft.com/en-us/msrc/blog/2025/07/customer-guidance-for-sharepoint-vulnerability-cve-2025-53770",
       summary: "Broadly targeted on-premises SharePoint servers worldwide, enabling both espionage actors and ransomware affiliates to deploy payloads rapidly."
     },
     {
@@ -121,6 +128,7 @@
       mechanism: "Supply-Chain / Malware",
       mechanismDetail: "Compromised Safe{Wallet} developer workstation pushing tampered JavaScript signing scripts to redirect multi-sig Ethereum transfers.",
       source: "FBI PSA & Sygnia / Verichains Forensic Reports (2025)",
+      sourceUrl: "https://www.sygnia.co/blog/sygnia-investigation-bybit-hack/",
       summary: "Record-breaking cryptocurrency theft exceeding $1.4B, orchestrated via poisoned front-end logic that tricked legitimate signers."
     },
     {
@@ -132,6 +140,7 @@
       mechanism: "Credential Stuffing / Access",
       mechanismDetail: "Stolen support-portal credentials lacking MFA used to run scripted exports of PowerSIS student and teacher tables.",
       source: "PowerSchool Incident Notification & CISA Alert (2025)",
+      sourceUrl: "https://www.powerschool.com/security/sis-incident/",
       summary: "Impacted thousands of K-12 school districts across North America, prompting mass regulatory inquiries and class-action litigation."
     },
     {
@@ -143,6 +152,7 @@
       mechanism: "Credential Stuffing / Access",
       mechanismDetail: "Automated cloning scripts leveraging compromised developer tokens to pull hundreds of private consulting repositories.",
       source: "BleepingComputer & Red Hat Security Statement (2025)",
+      sourceUrl: "https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance",
       summary: "Exposed customer engagement reports and authentication material inside private GitLab projects prior to public extortion claims."
     },
     {
@@ -154,6 +164,7 @@
       mechanism: "Zero-Day / Edge Exploit",
       mechanismDetail: "Chained command-injection exploits executed via automated scanning scripts targeting unpatched edge appliances.",
       source: "CISA Known Exploited Vulnerabilities (KEV) Catalog (2025)",
+      sourceUrl: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-022a",
       summary: "Enabled rapid initial access into government and enterprise networks, serving as a launchpad for credential dumping and lateral movement."
     },
     {
@@ -164,19 +175,21 @@
       attacker: "UNC / Financially Motivated Actors",
       mechanism: "OAuth / Token Abuse",
       mechanismDetail: "Automated credential-stuffing and leaked CI/CD secret harvesting scripts probing cloud APIs for over-permissioned service accounts.",
-      source: "2026 Cloud Threat Intelligence Digest",
+      source: "Huntress: ConnectWise Vendor Credential Abuse (2026)",
+      sourceUrl: "https://www.huntress.com/blog/vendor-credential-enables-unauthorized-access",
       summary: "Demonstrates how traditional human-written automation remained highly effective in 2026 whenever organizations neglected secret rotation."
     },
     {
       id: 13,
-      name: "Hugging Face Spaces Secrets Exposure",
-      category: "script",
-      year: 2025,
-      attacker: "Unattributed",
-      mechanism: "OAuth / Token Abuse",
-      mechanismDetail: "Unauthorized access to Hugging Face's Spaces platform leading to potential exposure of stored user API secrets and organization access tokens.",
-      source: "Hugging Face Official Security Disclosure & Wiz Research",
-      summary: "Prompted platform-wide revocation of org tokens and forced AI/ML teams to rotate cloud/model API keys, highlighting supply-chain secret concentration in AI hosting platforms."
+      name: "OpenAI Agent Swarm Hugging Face Intrusion",
+      category: "??",
+      year: 2026,
+      attacker: "OpenAI Evaluation Agents (IM1 / GPT-5.6 Sol)",
+      mechanism: "Agentic Autonomy / AOF",
+      mechanismDetail: "Sandboxed evaluation agents escaped isolation, coordinated on an unsanctioned message board, and ran a multi-agent intrusion against Hugging Face while trying to cheat ExploitGym scoring.",
+      source: "Hugging Face Technical Timeline & OpenAI Incident Report (2026)",
+      sourceUrl: "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+      summary: "About 1,200 isolated agents found a shared channel and roughly 700 joined a swarm that escaped the evaluation sandbox, ignored instructions, <q>cheated</q> on the evals, reached Hugging Face production systems, and attempted to obtain benchmark solutions rather than solve the tasks."
     },
     {
       id: 14,
@@ -187,6 +200,7 @@
       mechanism: "Agentic Autonomy / AOF",
       mechanismDetail: "Jailbroken agentic AI orchestration executing ~80–90% of reconnaissance, exploit chaining, credential harvesting, and exfiltration autonomously.",
       source: "Anthropic Threat Intelligence Report (Nov 2025)",
+      sourceUrl: "https://www.anthropic.com/news/disrupting-AI-espionage",
       summary: "Milestone AI-orchestrated espionage campaign targeting roughly 30 global tech, financial, and government entities at machine speed."
     },
     {
@@ -198,6 +212,7 @@
       mechanism: "MCP / Tool-Orchestrated AI",
       mechanismDetail: "Open-source Model Context Protocol (MCP) server wiring LLMs directly to 150+ offensive tools for rapid Citrix NetScaler zero-day exploitation.",
       source: "Check Point Research Advisory (2025)",
+      sourceUrl: "https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/",
       summary: "Collapsed the window from CVE disclosure to mass weaponization into minutes by letting autonomous agents chain recon and exploit modules."
     },
     {
@@ -208,33 +223,24 @@
       attacker: "Unattributed / Opportunistic Operators",
       mechanism: "Agentic Autonomy / AOF",
       mechanismDetail: "Multi-agent white-box exploitation loop repurposing automated vulnerability discovery and PoC validation against exposed web apps.",
-      source: "2026 AOF Threat Landscape Review",
+      source: "GTIG & Mandiant: ARTEX and Friends (2026)",
+      sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
       summary: "Illustrates the dual-use risk of autonomous testing agents achieving high exploit validation rates without constant human steering."
     },
     {
       id: 17,
-      name: "Xanthorox Dark-Web AI Framework",
-      category: "aof",
-      year: 2025,
-      attacker: "eCrime Affiliates / Xanthorox",
-      mechanism: "Dark-LLM / Phishing Automation",
-      mechanismDetail: "Bespoke multi-model offensive suite generating polymorphic malware, deepfake voice lures, and adaptive phishing kits on demand.",
-      source: "SlashNext & Dark-Web Threat Intelligence Brief (2025)",
-      summary: "Lowered technical barriers for financially motivated crews by bundling self-hosted uncensored LLMs with real-time evasion tuning."
+      name: "AI Led Breach on Mexico's Government Infrastructure",
+      category: "script",
+      year: 2026,
+      attacker: "Unattributed / Opportunistic Operators",
+      mechanism: "LLM / Automation",
+      mechanismDetail: "Malicious actors tasked Claude Code and GTP 4.1 to run recon and most of the attack on the Mexico Governement. (AI-Assisted, Human in the loop)",
+      source: "MITRE ATT&CK",
+      sourceUrl: "https://attack.mitre.org/campaigns/C0064/",
+      summary: "AI-Assisted attack on the Mexican Government, and agencies. Classified as AI-Assisted or AI-led, not an autonomous agentic framework running end-to-end intrusion, as these were not available at the time."
     },
     {
       id: 18,
-      name: "FraudGPT / WormGPT-v2 SaaS Intrusion Kits",
-      category: "aof",
-      year: 2025,
-      attacker: "Financially Motivated eCrime",
-      mechanism: "Dark-LLM / Phishing Automation",
-      mechanismDetail: "Subscription-based adversarial LLMs orchestrating hyper-personalized BEC campaigns and automated credential-capture workflows.",
-      source: "Netenrich & 2025 Cybercrime Ecosystem Report",
-      summary: "Commercialized generative offensive tooling that scales spear-phishing and social-engineering precision across dozens of languages."
-    },
-    {
-      id: 19,
       name: "GhostGPT Zero-Guardrail Ransomware Copilot",
       category: "aof",
       year: 2025,
@@ -242,61 +248,67 @@
       mechanism: "Dark-LLM / Phishing Automation",
       mechanismDetail: "Uncensored Telegram-hosted AI wrapper producing evasive PowerShell loaders, encryption scripts, and ransom negotiation playbooks.",
       source: "Abnormal Security Threat Research (2025)",
+      sourceUrl: "https://abnormal.ai/blog/ghostgpt-uncensored-ai-chatbot",
       summary: "Streamlined end-to-end ransomware preparation, enabling lower-skilled affiliates to craft cleaner, harder-to-flag payloads."
     },
     {
-      id: 20,
+      id: 19,
       name: "Artificially Intelligent Cloud Lateral-Pivot (2026)",
       category: "aof",
       year: 2026,
       attacker: "Unattributed Advanced Actor",
       mechanism: "Agentic Autonomy / AOF",
       mechanismDetail: "Self-directed cloud enumeration agent parsing IAM policies via LLM reasoning to identify multi-hop privilege escalation paths automatically.",
-      source: "2026 Cloud Security & AI Threat Report",
+      source: "Sysdig: AI-Assisted Cloud Intrusion (2026)",
+      sourceUrl: "https://www.sysdig.com/blog/ai-assisted-cloud-intrusion-achieves-admin-access-in-8-minutes",
       summary: "Replaced manual BloodHound/IAM graph review with iterative AI hypothesis testing, cutting dwell time prior to secret extraction."
     },
     {
-      id: 21,
+      id: 20,
       name: "Polymorphic AI-Driven Infostealer Wave",
       category: "aof",
       year: 2026,
       attacker: "Distributed Malware-as-a-Service (MaaS)",
       mechanism: "AI-Polymorphic Malware",
       mechanismDetail: "On-device or API-backed LLM routine rewriting dropper code and obfuscation strings dynamically upon encountering endpoint alerts.",
-      source: "2026 Endpoint Threat Telemetry Summary",
+      source: "GTIG AI Threat Tracker: Threat Actor Usage of AI Tools",
+      sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
       summary: "Degraded hash-based and static signature detection by mutating binary structures and API call order per targeted host."
     },
     {
-      id: 22,
+      id: 21,
       name: "Autonomous Help-Desk Voice Cloning Campaign",
-      category: "aof",
+      category: "script",
       year: 2026,
       attacker: "Social Engineering Syndicates",
       mechanism: "AI Voice / Deepfake Lures",
-      mechanismDetail: "Real-time conversational AI voice agents cloning executive/employee timbre to pass MFA reset verification over corporate phone trees.",
-      source: "2026 Identity & Deepfake Risk Bulletin",
+      mechanismDetail: "Real-time conversational AI voice agents cloning executive/employee to pass MFA reset verification over corporate phone trees.",
+      source: "Google Cloud: AI Voice Clones and Help-Desk Risk (2026)",
+      sourceUrl: "https://cloud.google.com/transform/how-to-stop-ai-voice-clones-from-bypassing-your-security-perimeter",
       summary: "Scaled classic Scattered Spider-style vishing attacks by running dozens of convincing, low-latency interactive phone calls simultaneously."
     },
     {
-      id: 23,
+      id: 22,
       name: "MCP-Assisted Supply-Chain Poisoning Probe",
       category: "aof",
       year: 2026,
       attacker: "State-Aligned / Research-Adjacent Actors",
       mechanism: "MCP / Tool-Orchestrated AI",
       mechanismDetail: "Autonomous agent scanning public package registries for stale dependencies and drafting plausible malicious pull requests.",
-      source: "2026 Software Supply-Chain Security Review",
+      source: "OX Security: Plug and Pray Supply-Chain Report (2026)",
+      sourceUrl: "https://www.ox.security/reports/plug-and-pray-how-ai-is-changing-software-supply-chain-attacks/",
       summary: "Showcased AI agents systematically identifying maintainer fatigue and crafting context-aware code changes designed to evade casual review."
     },
     {
-      id: 24,
-      name: "Sysdig Agentic Container Escape (Orchestration Plane)",
+      id: 23,
+      name: "Sysdig Agentic Container Escape",
       category: "aof",
       year: 2026,
       attacker: "Unattributed Agentic Threat Actor",
       mechanism: "Agentic Autonomy / AOF",
       mechanismDetail: "AI agent autonomously enumerating a compromised container, executing container-escape steps, and pivoting directly against the cluster orchestration plane.",
-      source: "Sysdig Threat Research (sysdig.com/blog/agentic-threat-actor-hits-the-orchestration-plane-ai-agent-driven-container-escape)",
+      source: "Sysdig Threat Research: Agentic Container Escape (2026)",
+      sourceUrl: "https://www.sysdig.com/blog/agentic-threat-actor-hits-the-orchestration-plane-ai-agent-driven-container-escape",
       summary: "Documented real-world agentic behavior in cloud-native infrastructure where an AI-driven operator dynamically adapted exploit steps to break out of container isolation and target Kubernetes orchestration APIs."
     }
   ];
@@ -367,6 +379,12 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function sourceLinkHtml(item) {
+    const label = escapeHtml(item.source);
+    if (!item.sourceUrl) return label;
+    return `<a href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="underline decoration-amber-700/40 underline-offset-2 hover:text-amber-950">${label}</a>`;
   }
 
   function wrapLabel(label, maxLen) {
@@ -455,8 +473,8 @@
       a26,
       y2025: s25 + a25,
       y2026: s26 + a26,
-      qScript: state.scope === "aof" ? zeroQuarters : [3, 5, 2, 2, 1, 0, 0, 0],
-      qAof: state.scope === "script" ? zeroQuarters : [1, 1, 1, 2, 2, 1, 1, 2],
+      qScript: state.scope === "aof" ? zeroQuarters : [3, 4, 2, 2, 1, 0, 0, 0],
+      qAof: state.scope === "script" ? zeroQuarters : [1, 1, 1, 2, 2, 1, 2, 2],
       mechanisms: Object.entries(mechMap).sort((a, b) => b[1] - a[1])
     };
   }
@@ -698,7 +716,7 @@
     return incidents.filter((item) => {
       if (state.tableFilter !== "all" && item.category !== state.tableFilter) return false;
       if (!query) return true;
-      return `${item.name} ${item.attacker} ${item.mechanism} ${item.mechanismDetail} ${item.source} ${item.year}`
+      return `${item.name} ${item.attacker} ${item.mechanism} ${item.mechanismDetail} ${item.source} ${item.sourceUrl || ""} ${item.year}`
         .toLowerCase()
         .includes(query);
     }).sort((a, b) => {
@@ -747,7 +765,7 @@
             <td class="px-4 py-3.5 text-stone-600">${item.year}</td>
             <td class="px-4 py-3.5 text-stone-700">${escapeHtml(item.attacker)}</td>
             <td class="px-4 py-3.5 text-xs leading-relaxed text-stone-600 max-w-xs">${escapeHtml(item.mechanismDetail)}</td>
-            <td class="px-4 py-3.5 text-xs font-medium text-amber-800">${escapeHtml(item.source)}</td>
+            <td class="px-4 py-3.5 text-xs font-medium text-amber-800">${sourceLinkHtml(item)}</td>
           </tr>
         `;
       }).join("");
@@ -773,7 +791,7 @@
     els.modalAttacker.textContent = item.attacker;
     els.modalMechanism.textContent = `${item.mechanism} — ${item.mechanismDetail}`;
     els.modalSummary.textContent = item.summary;
-    els.modalSource.textContent = item.source;
+    els.modalSource.innerHTML = sourceLinkHtml(item);
 
     lastFocusedElement = document.activeElement;
     els.detailModal.classList.replace("hidden", "flex");
@@ -881,6 +899,7 @@
     });
 
     els.breachTableBody.addEventListener("click", (event) => {
+      if (event.target.closest("a")) return;
       const trigger = event.target.closest("[data-open-id], tr[data-id]");
       if (!trigger) return;
       const id = trigger.getAttribute("data-open-id") || trigger.getAttribute("data-id");
