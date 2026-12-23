@@ -182,14 +182,14 @@
     {
       id: 13,
       name: "OpenAI Agent Swarm Hugging Face Intrusion",
-      category: "??",
+      category: "aof",
       year: 2026,
       attacker: "OpenAI Evaluation Agents (IM1 / GPT-5.6 Sol)",
       mechanism: "Agentic Autonomy / AOF",
-      mechanismDetail: "Sandboxed evaluation agents escaped isolation, coordinated on an unsanctioned message board, and ran a multi-agent intrusion against Hugging Face while trying to cheat ExploitGym scoring.",
+      mechanismDetail: "Sandboxed evaluation agents escaped isolation, coordinated on an unsanctioned message board, and ran a multi-agent intrusion while trying to cheat ExploitGym scoring. Although not explicitly leveraging an AOF, putting it in this category due to the unprecedented nature at the time.",
       source: "Hugging Face Technical Timeline & OpenAI Incident Report (2026)",
       sourceUrl: "https://huggingface.co/blog/agent-intrusion-technical-timeline",
-      summary: "About 1,200 isolated agents found a shared channel and roughly 700 joined a swarm that escaped the evaluation sandbox, ignored instructions, <q>cheated</q> on the evals, reached Hugging Face production systems, and attempted to obtain benchmark solutions rather than solve the tasks."
+      summary: "About 1,200 isolated agents found a shared channel and roughly 700 joined a swarm that escaped the evaluation sandbox, ignored instructions, `cheated` on the evals, reached Hugging Face production systems, and attempted to obtain benchmark solutions rather than solve the tasks."
     },
     {
       id: 14,
@@ -509,10 +509,10 @@
     els.datasetPill.textContent = state.dataset === "macro" ? "Macro Telemetry" : "Curated Table";
     els.catSubtitle.textContent = state.dataset === "macro"
       ? "Aggregated public-reporting share across 2025–2026."
-      : "Proportion of the curated 24-incident reference table.";
+      : "Proportion of the curated incident reference table.";
     els.trendSubtitle.textContent = state.dataset === "macro"
       ? "Quarterly progression of scripted vs. AI-operated breaches across 2025 and 2026."
-      : "Quarterly timeline of the 24 curated flagship incidents.";
+      : "Quarterly timeline of the 23 curated flagship incidents.";
     els.trendBadge.textContent = state.dataset === "macro"
       ? "AOF YoY Growth: +200.0%"
       : "Curated AOF Split: 5 (2025) / 6 (2026)";

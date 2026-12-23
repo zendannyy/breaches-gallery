@@ -49,7 +49,7 @@
               The 2025–2026 Shift from Scripted and Human Operated Intrusions to Autonomous Offensive Frameworks
             </h2>
             <p class="text-sm leading-relaxed text-stone-600 sm:text-base">
-              This interactive intelligence collection synthesizes cybersecurity breaches across 2025 and 2026 in two operational paradigms: <strong>Category 1 (Attacker-Operated / Scripts)</strong> and <strong>Category 2 (AI-Operated / AOFs)</strong>. The <strong>Visual Analytics</strong> section below defaults to an expanded public-reporting aggregation covering major tracked disclosures throughout 2025 and 2026, while the <strong>Unified Reference Table</strong> preserves the curated 24 flagship incidents (12 scripts and 12 AOFs, including the OpenAI agent-swarm intrusion into Hugging Face and Sysdig's Agentic Container Escape).
+              This interactive intelligence collection synthesizes cybersecurity breaches across 2025 and 2026 in two operational paradigms: <strong>Category 1 (Attacker-Operated / Scripts)</strong> and <strong>Category 2 (AI-Operated / AOFs)</strong>. The <strong>Visual Analytics</strong> section below defaults to an expanded public-reporting aggregation covering major tracked disclosures throughout 2025 and 2026, while the <strong>Unified Reference Table</strong> preserves the curated 23 flagship incidents (13 human operated/scripted attacks and 10 AOFs).
             </p>
           </div>
           <div class="flex shrink-0 flex-col gap-2 sm:flex-row lg:flex-col">
@@ -75,7 +75,7 @@
 
         <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
           <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-slate-600">
-            <span>Category 1: Scripts</span>
+            <span>Category 1: Attacker-Operated / Scripts</span>
             <span class="text-base" aria-hidden="true">&#128295;</span>
           </div>
           <p id="kpiScripts" class="mt-2 text-3xl font-bold text-slate-700">2,700</p>
@@ -114,7 +114,7 @@
           <span id="dataset-filter-label" class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">Analytics Dataset</span>
           <div class="inline-flex rounded-xl border border-stone-200 bg-stone-100 p-1 text-xs font-semibold" role="group" aria-labelledby="dataset-filter-label">
             <button type="button" data-dataset="macro" class="dataset-btn tab-active rounded-lg px-3 py-1.5 transition" aria-pressed="true">Broader 2025–2026 (4,220)</button>
-            <button type="button" data-dataset="curated" class="dataset-btn rounded-lg px-3 py-1.5 text-stone-700 transition hover:bg-stone-200" aria-pressed="false">Curated Table (24)</button>
+            <button type="button" data-dataset="curated" class="dataset-btn rounded-lg px-3 py-1.5 text-stone-700 transition hover:bg-stone-200" aria-pressed="false">Curated Table</button>
           </div>
         </div>
       </div>
@@ -197,14 +197,14 @@
       <div class="space-y-2">
         <h2 id="table-heading" class="text-xl font-bold tracking-tight text-stone-900 sm:text-2xl">Unified Breach Reference Table</h2>
         <p class="max-w-3xl text-sm leading-relaxed text-stone-600">
-          This unified table consolidates all 24 documented breaches—12 in Category 1 (Attacker/Scripts) and 12 in Category 2 (AI-Operated / AOFs), including the <strong>OpenAI Agent Swarm Hugging Face Intrusion</strong> and the <strong>Sysdig Agentic Container Escape</strong>. It includes the required columns for <strong>Name of Breach</strong>, <strong>Attacker Attributed</strong>, <strong>Attack Mechanism</strong>, and <strong>Reference Source</strong>. Use the search box, category tabs, or sortable headers to explore, and click any row to inspect an executive summary.
+          This unified table consolidates all 3 documented breaches—12 in Category 1 (Attacker/Scripts) and 12 in Category 2 (AI-Operated / AOFs), including the <strong>OpenAI Agent Swarm Hugging Face Intrusion</strong> and the <strong>Sysdig Agentic Container Escape</strong>. It includes the required columns for <strong>Name of Breach</strong>, <strong>Attacker Attributed</strong>, <strong>Attack Mechanism</strong>, and <strong>Reference Source</strong>. Use the search box, category tabs, or sortable headers to explore, and click any row to inspect an executive summary.
         </p>
       </div>
 
       <div class="rounded-2xl border border-stone-200 bg-white shadow-sm">
         <div class="flex flex-col gap-4 border-b border-stone-200 p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
           <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Table category filters">
-            <button type="button" data-filter="all" class="table-filter-btn tab-active rounded-lg px-3 py-1.5 text-xs font-semibold transition" aria-pressed="true">All (24)</button>
+            <button type="button" data-filter="all" class="table-filter-btn tab-active rounded-lg px-3 py-1.5 text-xs font-semibold transition" aria-pressed="true">All (23)</button>
             <button type="button" data-filter="script" class="table-filter-btn rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100" aria-pressed="false">Cat 1: Scripts (12)</button>
             <button type="button" data-filter="aof" class="table-filter-btn rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs font-semibold text-amber-800 transition hover:bg-amber-50" aria-pressed="false">Cat 2: AOFs (12)</button>
           </div>
@@ -216,7 +216,7 @@
 
         <div class="overflow-x-auto">
           <table class="w-full min-w-[780px] text-left text-sm">
-            <caption class="visually-hidden">Curated 24-incident breach reference table</caption>
+            <caption class="visually-hidden">Curated incident breach reference table</caption>
             <thead class="bg-stone-50 text-xs font-semibold uppercase tracking-wider text-stone-600">
               <tr>
                 <th class="sortable-th px-4 py-3.5" data-sort="name" tabindex="0" aria-sort="none" scope="col">Name of Breach <span class="sort-ind" data-for="name" aria-hidden="true">&#8597;</span></th>
@@ -232,7 +232,7 @@
         </div>
 
         <div class="flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 px-4 py-3 text-xs text-stone-500">
-          <span id="tableCount" aria-live="polite">Showing 24 of 24 incidents</span>
+          <span id="tableCount" aria-live="polite">Showing 23 of 23 incidents</span>
           <span>Click any row to view detailed tactical context</span>
         </div>
       </div>
@@ -253,11 +253,9 @@
           <p class="mt-2 text-xs leading-relaxed text-stone-600">
             Many top Category 1 breaches relied on stolen OAuth tokens, vishing against help desks, and unpatched edge appliances rather than exotic zero-days. 
             Countermeasures include: 
-            <ul>
-              <li>Phishing-resistant MFA</li>
-              <li>Re-training awareness for help desk and other high privilege roles</li>
-              <li>Strict token scoping neutralize the majority of pivoting</li>
-            </ul>
+              Phishing-resistant MFA
+              Re-training awareness for help desk and other high privilege roles
+              Strict token scoping neutralize the majority of pivoting
           </p>
         </div>
         <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
@@ -265,26 +263,20 @@
           <h3 class="text-sm font-bold text-stone-900">Compress Detection to Machine Speed</h3>
           <p class="mt-2 text-xs leading-relaxed text-stone-600">
             Category 2 (AOF) campaigns execute reconnaissance, credential testing, container escapes, and lateral movement in minutes instead of days.
-            <ul>
-              <li>Behavioral velocity alerts</li>
-              <li>Automated session revocation, key revocation (playbooks or workflows)</li>
-              <li>API rate-limiting and tight scopes can help interrupt agentic loops</li>
-              <li>Honeytokens and decoys</li>
-              <li>Risk-based scoring alerting</li>
-              </li>
-            </ul>
+              Automated session revocation, key revocation (playbooks or workflows).
+              API rate-limiting and tight scopes can help interrupt agentic loops.
+              Honeytokens and decoys.
+              Risk-based scoring alerting.
           </p>
         </div>
         <div class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
           <div class="mb-2 text-lg" aria-hidden="true"></div>
           <h3 class="text-sm font-bold text-stone-900">Protect AI Pipelines &amp; Orchestration Planes</h3>
           <p class="mt-2 text-xs leading-relaxed text-stone-600">
-            <ul>
-              <li> Monitor outbound LLM/agent traffic
-              <li>Enforce least-privilege everywhere: containers, Kubernetes RBAC and sandboxing for MCP/plugin tools
-              <li>Egress controls to limit autonomous agents from escaping containers
-              </li>
-            </ul>
+            Monitor outbound LLM/agent traffic
+            Enforce least-privilege everywhere: containers, Kubernetes RBAC and sandboxing for MCP/plugin tools
+            Egress controls to limit autonomous agents from escaping containers
+
           </p>
         </div>
       </div>
@@ -293,7 +285,7 @@
 
   <footer class="border-t border-stone-200 bg-white py-6">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-stone-500 sm:flex-row sm:px-6 lg:px-8">
-      <p>2025–2026 Breach Intelligence SPA &bull; Aggregated Telemetry + Curated 24-Incident Table</p>
+      <p>2025–2026 Breach Intelligence SPA &bull; Aggregated Telemetry + Curated 23-Breach Table</p>
       <p>Interactive report built with Tailwind CSS &amp; Chart.js (Canvas)</p>
     </div>
   </footer>

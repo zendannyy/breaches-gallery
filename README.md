@@ -22,4 +22,4 @@ This gives us an idea of scale.
 - For a high-level overview, see the top numbers 
 - For a lookback and trends see the [charts](https://zendannyy.github.io/breaches-gallery/#analytics) for Year-over-year comparison showing the contrast between 2025 & 2026.
 - For a closer look at some of these breaches (23 of them) see the Unified Breach [Reference Table](https://zendannyy.github.io/breaches-gallery/#table-section)
-- And for defensive measaures you can take see the [Mitigations & Detection Strategies](https://zendannyy.github.io/breaches-gallery/#takeaways)
+- And for defensive measaures you can take see the [Countermeasures & Detection Strategies](https://zendannyy.github.io/breaches-gallery/#takeaways)
