@@ -10,7 +10,7 @@
   const macroTelemetry = {
     quarters: ["Q1 25", "Q2 25", "Q3 25", "Q4 25", "Q1 26", "Q2 26", "Q3 26", "Q4 26"],
     scriptQuarterly: [370, 360, 355, 335, 325, 320, 315, 320],
-    aofQuarterly: [55, 80, 105, 140, 210, 265, 315, 350],
+    aofQuarterly: [5, 80, 105, 140, 210, 265, 315, 350],
     script2025: 1420,
     script2026: 1280,
     aof2025: 380,
@@ -320,8 +320,7 @@
     tableFilter: "all",
     search: "",
     sortKey: "category",
-    sortDir: "asc",
-    matrixGroup: "all"
+    sortDir: "asc"
   };
 
   const els = {};
@@ -463,21 +462,17 @@
     els.kpiAofs.textContent = fmt(metrics.aCount);
     els.kpiAofsSub.textContent = share(metrics.aCount);
 
-    const dominantYear = metrics.y2026 >= metrics.y2025 ? "2026" : "2025";
-    els.kpiYear.textContent = dominantYear;
-    els.kpiYearSub.textContent = `${fmt(metrics.y2025)} in 2025 • ${fmt(metrics.y2026)} in 2026`;
-
     els.mechanismBadge.textContent = `Showing ${fmt(metrics.total)} incident${metrics.total === 1 ? "" : "s"}`;
     els.datasetPill.textContent = state.dataset === "macro" ? "Macro Telemetry" : "Curated Table";
     els.catSubtitle.textContent = state.dataset === "macro"
       ? "Aggregated public-reporting share across 2025–2026."
       : "Proportion of the curated incident reference table.";
     els.trendSubtitle.textContent = state.dataset === "macro"
-      ? "Quarterly progression of Attacker-Operated / scripted vs. AI-operated breaches across 2025 and 2026."
+      ? "Quarterly progression of scripted vs. AI-operated breaches across 2025 and 2026."
       : "Quarterly timeline of the 23 curated flagship incidents.";
     els.trendBadge.textContent = state.dataset === "macro"
       ? "AOF YoY Growth: +200.0%"
-      : "Curated AOF Split:  (2025) /  (2026)";
+      : "Curated AOF Split: 5 (2025) / 6 (2026)";
   }
 
   function destroyChart(key) {
@@ -651,7 +646,6 @@
     });
   }
 
-
   function getFilteredTableRows() {
     const query = state.search.trim().toLowerCase();
     return incidents.filter((item) => {
@@ -776,9 +770,9 @@
   function cacheElements() {
     [
       "kpiTotal", "kpiTotalSub", "kpiScripts", "kpiScriptsSub", "kpiAofs", "kpiAofsSub",
-      "kpiYear", "kpiYearSub", "mechanismBadge", "datasetPill", "catSubtitle", "trendSubtitle",
+      "mechanismBadge", "datasetPill", "catSubtitle", "trendSubtitle",
       "trendBadge", "categoryChart", "yearChart", "trendChart", "mechanismChart",
-      "comparisonGrid", "breachTableBody", "tableCount", "searchInput", "detailModal",
+      "breachTableBody", "tableCount", "searchInput", "detailModal",
       "modalBadges", "modalTitle", "modalAttacker", "modalMechanism", "modalSummary",
       "modalSource", "closeModal", "closeModalBtn", "mainNav"
     ].forEach((id) => {
@@ -813,14 +807,6 @@
         state.tableFilter = button.getAttribute("data-filter");
         syncTableFilterButtons();
         renderTable();
-      });
-    });
-
-    document.querySelectorAll(".matrix-btn").forEach((button) => {
-      button.addEventListener("click", () => {
-        state.matrixGroup = button.getAttribute("data-matrix");
-        setExclusiveActive(".matrix-btn", button, ["bg-white"], ["bg-white"]);
-        renderComparisonMatrix();
       });
     });
 
