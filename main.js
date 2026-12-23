@@ -138,9 +138,9 @@
       year: 2025,
       attacker: "Unattributed (Extortion Group)",
       mechanism: "Credential Stuffing / Access",
-      mechanismDetail: "Stolen support-portal credentials lacking MFA used to run scripted exports of PowerSIS student and teacher tables.",
-      source: "PowerSchool Incident Notification & CISA Alert (2025)",
-      sourceUrl: "https://www.powerschool.com/security/sis-incident/",
+      mechanismDetail: "Stolen customer support-portal credentials lacking MFA used to run scripted exports of PowerSIS student and teacher tables.",
+      source: "PowerSchool CrowdStrike Investigtion Report (2025)",
+      sourceUrl: "https://www.powerschool.com/wp-content/uploads/2026/10/PowerSchool-CrowdStrike-Final-Report.pdf",
       summary: "Impacted thousands of K-12 school districts across North America, prompting mass regulatory inquiries and class-action litigation."
     },
     {
@@ -235,7 +235,7 @@
       attacker: "Unattributed / Opportunistic Operators",
       mechanism: "LLM / Automation",
       mechanismDetail: "Malicious actors tasked Claude Code and GTP 4.1 to run recon and most of the attack on the Mexico Governement. (AI-Assisted, Human in the loop)",
-      source: "MITRE ATT&CK",
+      source: "MITRE ATT&CK Campaign Writeup",
       sourceUrl: "https://attack.mitre.org/campaigns/C0064/",
       summary: "AI-Assisted attack on the Mexican Government, and agencies. Classified as AI-Assisted or AI-led, not an autonomous agentic framework running end-to-end intrusion, as these were not available at the time."
     },
@@ -313,6 +313,7 @@
     }
   ];
 
+  
 
   const state = {
     scope: "all",
@@ -651,28 +652,7 @@
     });
   }
 
-  function renderComparisonMatrix() {
-    const items = state.matrixGroup === "all"
-      ? comparisonData
-      : comparisonData.filter((item) => item.group === state.matrixGroup);
-
-    els.comparisonGrid.innerHTML = items.map((item) => `
-      <article class="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm fade-in">
-        <h3 class="mb-4 text-sm font-bold text-stone-900">${escapeHtml(item.dimension)}</h3>
-        <div class="space-y-3">
-          <div class="rounded-xl border border-slate-100 bg-slate-50/70 p-3.5">
-            <div class="mb-1 text-[11px] font-bold uppercase tracking-wider text-slate-700">Category 1: Attacker-Operated (Scripts)</div>
-            <p class="text-xs leading-relaxed text-stone-700">${escapeHtml(item.script)}</p>
-          </div>
-          <div class="rounded-xl border border-amber-100 bg-amber-50/70 p-3.5">
-            <div class="mb-1 text-[11px] font-bold uppercase tracking-wider text-amber-800">Category 2: AI-Operated (AOFs)</div>
-            <p class="text-xs leading-relaxed text-stone-700">${escapeHtml(item.aof)}</p>
-          </div>
-        </div>
-      </article>
-    `).join("");
-  }
-
+ 
   function getFilteredTableRows() {
     const query = state.search.trim().toLowerCase();
     return incidents.filter((item) => {
