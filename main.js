@@ -314,7 +314,6 @@
   ];
 
   
-
   const state = {
     scope: "all",
     dataset: "macro",
@@ -474,11 +473,11 @@
       ? "Aggregated public-reporting share across 2025–2026."
       : "Proportion of the curated incident reference table.";
     els.trendSubtitle.textContent = state.dataset === "macro"
-      ? "Quarterly progression of scripted vs. AI-operated breaches across 2025 and 2026."
+      ? "Quarterly progression of Attacker-Operated / scripted vs. AI-operated breaches across 2025 and 2026."
       : "Quarterly timeline of the 23 curated flagship incidents.";
     els.trendBadge.textContent = state.dataset === "macro"
       ? "AOF YoY Growth: +200.0%"
-      : "Curated AOF Split: 5 (2025) / 6 (2026)";
+      : "Curated AOF Split:  (2025) /  (2026)";
   }
 
   function destroyChart(key) {
@@ -652,7 +651,7 @@
     });
   }
 
- 
+
   function getFilteredTableRows() {
     const query = state.search.trim().toLowerCase();
     return incidents.filter((item) => {
@@ -890,10 +889,9 @@
     cacheElements();
     bindEvents();
     updateKPIs();
-    renderCharts();
-    renderComparisonMatrix();
     renderTable();
     syncTableFilterButtons();
+    renderCharts();
   }
 
   init();
