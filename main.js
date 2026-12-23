@@ -313,73 +313,7 @@
     }
   ];
 
-  const comparisonData = [
-    {
-      dimension: "Execution Speed & Tempo",
-      group: "speed",
-      script: "Bound by human operator hours and pre-written batch scripts; dwell time often spans days to weeks between initial access and exfiltration.",
-      aof: "Operates at machine speed (minutes to hours), running parallel reconnaissance, exploitation, and validation loops continuously with minimal human latency."
-    },
-    {
-      dimension: "Scale & Concurrency",
-      group: "speed",
-      script: "Scales well for uniform, known CVEs or mass credential sprays, but struggles when targets have unique schemas or custom configurations.",
-      aof: "Simultaneously adapts to dozens of heterogeneous environments, tailoring payloads, queries, and social lures dynamically per victim."
-    },
-    {
-      dimension: "Tooling & Adaptability",
-      group: "tradecraft",
-      script: "Static Python/PowerShell scripts, Cobalt Strike, commercial pentest tools, and rigid exploit chains that break if an edge case changes.",
-      aof: "Agentic frameworks (MCP servers, multi-agent loops, dark LLMs) that inspect error messages, rewrite broken syntax, and self-correct mid-intrusion."
-    },
-    {
-      dimension: "Evasion Characteristics",
-      group: "tradecraft",
-      script: "Relies on known obfuscators, living-off-the-land binaries (LOLBins), and legitimate SaaS apps or OAuth tokens to blend into admin noise.",
-      aof: "Adds on-the-fly code polymorphism, natural-language social engineering, and real-time voice/text impersonation that bypass static heuristics."
-    },
-    {
-      dimension: "Attribution Signals",
-      group: "attribution",
-      script: "Clearer forensic fingerprints: reused C2 infrastructure, consistent script coding styles, timezone-bound operator activity, and recycled playbooks.",
-      aof: "Blurred attribution due to off-the-shelf/dark-web AI wrappers, 24/7 execution timing, and occasional LLM hallucination artifacts in logs."
-    },
-    {
-      dimension: "Primary Defensive Counter",
-      group: "attribution",
-      script: "Phishing-resistant MFA, patch velocity on edge devices (Ivanti, SharePoint, Oracle), strict OAuth app governance, and secret rotation.",
-      aof: "Behavioral velocity alerts, API/token rate limiting, automated session revocation, zero-trust sandboxing for MCP/AI tools, and orchestration-plane RBAC."
-    }
-  ];
-
-  const state = {
-    scope: "all",
-    dataset: "macro",
-    tableFilter: "all",
-    search: "",
-    sortKey: "category",
-    sortDir: "asc",
-    matrixGroup: "all"
-  };
-
-  const els = {};
-  const charts = {
-    category: null,
-    year: null,
-    trend: null,
-    mechanism: null
-  };
-
-  let lastFocusedElement = null;
-
-  function escapeHtml(value) {
-    return String(value)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
-  }
+  
 
   function sourceLinkHtml(item) {
     const label = escapeHtml(item.source);
