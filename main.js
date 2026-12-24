@@ -10,11 +10,11 @@
   const macroTelemetry = {
     quarters: ["Q1 25", "Q2 25", "Q3 25", "Q4 25", "Q1 26", "Q2 26", "Q3 26", "Q4 26"],
     scriptQuarterly: [370, 360, 355, 335, 325, 320, 315, 320],
-    aofQuarterly: [5, 80, 105, 140, 210, 265, 315, 350],
+    aofQuarterly: [0, 1, 1, 6, 7, 28, 93, 676],
     script2025: 1420,
     script2026: 1280,
-    aof2025: 380,
-    aof2026: 1140,
+    aof2025: 8,
+    aof2026: 804,
     mechanisms: {
       script: [
         ["Zero-Day / Edge Exploit", 680],
@@ -25,11 +25,11 @@
         ["Supply-Chain / Malware", 170]
       ],
       aof: [
-        ["Dark-LLM / Phishing Automation", 430],
-        ["Agentic Autonomy / AOF", 340],
-        ["MCP / Tool-Orchestrated AI", 290],
-        ["AI Voice / Deepfake Lures", 260],
-        ["AI-Polymorphic Malware", 200]
+        ["Dark-LLM / Phishing Automation", 230],
+        ["Agentic Autonomy / AOF", 182],
+        ["MCP / Tool-Orchestrated AI", 155],
+        ["AI Voice / Deepfake Lures", 139],
+        ["AI-Polymorphic Malware", 106]
       ]
     }
   };
@@ -42,7 +42,7 @@
       year: 2025,
       attacker: "UNC6395",
       mechanism: "OAuth / Token Abuse",
-      mechanismDetail: "Compromised OAuth & refresh tokens used with automated scripts to exfiltrate Salesforce CRM records across downstream customer tenants.",
+      mechanismDetail: "Compromised OAuth & refresh tokens used with automation to exfiltrate Salesforce CRM records across downstream customer tenants.",
       source: "Google Threat Intelligence Group (GTIG) & Mandiant 2025 Advisory",
       sourceUrl: "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift",
       summary: "Large-scale SaaS supply-chain intrusion abusing stolen integration tokens to run rapid, scripted SOQL queries and harvest sensitive secrets from CRM instances."
@@ -470,8 +470,11 @@
     els.trendSubtitle.textContent = state.dataset === "macro"
       ? "Quarterly progression of scripted vs. AI-operated breaches across 2025 and 2026."
       : "Quarterly timeline of the 23 curated flagship incidents.";
+    const aofYoy = metrics.a25
+      ? `${(((metrics.a26 - metrics.a25) / metrics.a25) * 100).toFixed(1)}%`
+      : "n/a";
     els.trendBadge.textContent = state.dataset === "macro"
-      ? "AOF YoY Growth: +200.0%"
+      ? `AOF YoY Growth: +${aofYoy}`
       : "Curated AOF Split: 5 (2025) / 6 (2026)";
   }
 
@@ -529,7 +532,7 @@
         labels: ["2025", "2026"],
         datasets: [
           {
-            label: "Scripts (Cat 1)",
+            label: "Scripted (Cat 1)",
             data: [metrics.s25, metrics.s26],
             backgroundColor: SCRIPT_COLOR,
             borderRadius: 6
@@ -570,7 +573,7 @@
         labels: macroTelemetry.quarters,
         datasets: [
           {
-            label: "Scripts (Cat 1)",
+            label: "Scripted (Cat 1)",
             data: metrics.qScript,
             borderColor: SCRIPT_COLOR,
             backgroundColor: "rgba(71, 85, 105, 0.12)",

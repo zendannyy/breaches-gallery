@@ -69,8 +69,8 @@
             <span>Incidents in View</span>
             <span class="text-base" aria-hidden="true">&#128202;</span>
           </div>
-          <p id="kpiTotal" class="mt-2 text-3xl font-bold text-stone-900">4,220</p>
-          <p id="kpiTotalSub" class="mt-1 text-xs text-stone-500">2,700 Script &bull; 1,520 AOF</p>
+          <p id="kpiTotal" class="mt-2 text-3xl font-bold text-stone-900">3,512</p>
+          <p id="kpiTotalSub" class="mt-1 text-xs text-stone-500">2,700 Scripted &bull; 812 AOF</p>
         </div>
 
         <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
@@ -79,7 +79,7 @@
             <span class="text-base" aria-hidden="true">&#128295;</span>
           </div>
           <p id="kpiScripts" class="mt-2 text-3xl font-bold text-slate-700">2,700</p>
-          <p id="kpiScriptsSub" class="mt-1 text-xs text-stone-500">64.0% of view</p>
+          <p id="kpiScriptsSub" class="mt-1 text-xs text-stone-500">76.9% of view</p>
         </div>
 
         <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
@@ -87,8 +87,8 @@
             <span>Category 2: AOFs</span>
             <span class="text-base" aria-hidden="true">&#129302;</span>
           </div>
-          <p id="kpiAofs" class="mt-2 text-3xl font-bold text-amber-700">1,520</p>
-          <p id="kpiAofsSub" class="mt-1 text-xs text-stone-500">36.0% of view</p>
+          <p id="kpiAofs" class="mt-2 text-3xl font-bold text-amber-700">812</p>
+          <p id="kpiAofsSub" class="mt-1 text-xs text-stone-500">23.1% of view</p>
         </div>
       </div>
     </section>
@@ -104,7 +104,7 @@
         <div class="flex shrink-0 flex-col gap-1.5">
           <span id="dataset-filter-label" class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">Analytics Dataset</span>
           <div class="inline-flex rounded-xl border border-stone-200 bg-stone-100 p-1 text-xs font-semibold" role="group" aria-labelledby="dataset-filter-label">
-            <button type="button" data-dataset="macro" class="dataset-btn tab-active rounded-lg px-3 py-1.5 transition" aria-pressed="true">Broader 2025–2026 (4,220)</button>
+            <button type="button" data-dataset="macro" class="dataset-btn tab-active rounded-lg px-3 py-1.5 transition" aria-pressed="true">Broader 2025–2026 (3,512)</button>
             <button type="button" data-dataset="curated" class="dataset-btn rounded-lg px-3 py-1.5 text-stone-700 transition hover:bg-stone-200" aria-pressed="false">Curated Table</button>
           </div>
         </div>
@@ -127,7 +127,9 @@
         <div class="flex flex-col rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
           <div class="mb-4">
             <h3 class="text-base font-semibold text-stone-900">Annual Breach Volume: 2025 vs. 2026</h3>
-            <p class="text-xs text-stone-500">Year-over-year comparison showing AOF type attack growth accelerating sharply in 2026.</p>
+            <p class="text-xs text-stone-500">Year-over-year comparison showing AOF type attack growth accelerating sharply in 2026.
+              [Dailyai.com has a count of 783 AI-led attacks, & 29 fully autonomous](https://hackingincidents.ai/)
+            </p>
           </div>
           <div class="chart-container">
             <canvas id="yearChart" role="img" aria-label="Bar chart comparing annual breach volume for 2025 and 2026"></canvas>
@@ -156,7 +158,7 @@
               <p class="text-xs text-stone-500">Frequency of initial access and execution vectors across the selected dataset and scope.</p>
             </div>
             <span id="mechanismBadge" class="inline-flex w-fit rounded-full bg-stone-100 px-3 py-1 text-xs font-medium text-stone-700">
-              Showing 4,220 incidents
+              Showing 3,512 incidents
             </span>
           </div>
           <div class="chart-container chart-container--wide chart-container--tall">
