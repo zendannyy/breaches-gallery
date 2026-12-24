@@ -17,7 +17,7 @@
     aof2026: 804,
     mechanisms: {
       script: [
-        ["Zero-Day / Edge Exploit", 680],
+        ["Vulnerability-Day / Edge Exploit", 680],
         ["Credential Stuffing / Access", 590],
         ["Ransomware / Identity Abuse", 540],
         ["OAuth / Token Abuse", 410],
