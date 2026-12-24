@@ -775,6 +775,7 @@
       "kpiTotal", "kpiTotalSub", "kpiScripts", "kpiScriptsSub", "kpiAofs", "kpiAofsSub",
       "mechanismBadge", "datasetPill", "catSubtitle", "trendSubtitle",
       "trendBadge", "categoryChart", "yearChart", "trendChart", "mechanismChart",
+      "dailyAiLedCount", "dailyAiFullCount",
       "breachTableBody", "tableCount", "searchInput", "detailModal",
       "modalBadges", "modalTitle", "modalAttacker", "modalMechanism", "modalSummary",
       "modalSource", "closeModal", "closeModalBtn", "mainNav"
@@ -874,6 +875,35 @@
     });
   }
 
+  function dailyAiRole(incident) {
+    if (incident.r === "fully-autonomous") return "full";
+    if (incident.r === "directed-autonomous") return "directed";
+    if (incident.r === "augmented" && incident.rt === "directed-autonomous") return "mixed";
+    return "augmented";
+  }
+
+  async function loadDailyAiCounts() {
+    if (!els.dailyAiLedCount || !els.dailyAiFullCount) return;
+    try {
+      const response = await fetch("https://dailyai.com/wp-json/dailyai-cyber/v1/data");
+      if (!response.ok) throw new Error(`DailyAI request failed: ${response.status}`);
+      const data = await response.json();
+      const incidents = Array.isArray(data.inc) ? data.inc : [];
+      const aiLed = incidents.filter((incident) => {
+        const role = dailyAiRole(incident);
+        return role === "directed" || role === "mixed";
+      }).length;
+      const fullyAutonomous = incidents.filter((incident) => dailyAiRole(incident) === "full").length;
+      if (!aiLed && !fullyAutonomous) throw new Error("DailyAI payload had no countable incidents");
+      els.dailyAiLedCount.textContent = fmt(aiLed);
+      els.dailyAiFullCount.textContent = fmt(fullyAutonomous);
+    } catch (error) {
+      els.dailyAiLedCount.textContent = "n/a";
+      els.dailyAiFullCount.textContent = "n/a";
+      console.warn("DailyAI live counts unavailable.", error);
+    }
+  }
+
   function init() {
     cacheElements();
     bindEvents();
@@ -881,6 +911,7 @@
     renderTable();
     syncTableFilterButtons();
     renderCharts();
+    loadDailyAiCounts();
   }
 
   init();

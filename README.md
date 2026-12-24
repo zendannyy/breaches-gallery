@@ -1,7 +1,7 @@
 ## Breach Gallery 
 
 An attempt at giving an overview of the madness in Cybersecurity of the last 2 years. 
-We know vulnerabilities skyrockedted this year (albeit many of them low-severity)
+We know vulnerabilities skyrocketed this year (albeit many of them low-severity)
 Did the breaches really go parabolic in late 2026? 
 Let's take a look 
 
@@ -24,4 +24,4 @@ Note: Since some breaches were heavily assisted with AI but still had human/atta
 - For a high-level overview, see the top numbers 
 - For a lookback and trends see the [charts](https://zendannyy.github.io/breaches-gallery/#analytics) for Year-over-year comparison showing the contrast between 2025 & 2026.
 - For a closer look at some of these breaches (23 of them) see the Unified Breach [Reference Table](https://zendannyy.github.io/breaches-gallery/#table-section)
-- And for defensive measaures you can take see the [Countermeasures & Detection Strategies](https://zendannyy.github.io/breaches-gallery/#takeaways)
+- And for defensive measaures you can take a look at the [Countermeasures & Detection Strategies](https://zendannyy.github.io/breaches-gallery/#takeaways)
