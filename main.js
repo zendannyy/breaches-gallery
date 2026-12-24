@@ -538,7 +538,7 @@
             borderRadius: 6
           },
           {
-            label: "AOFs (Cat 2)",
+            label: "AI-Operated / AOFs (Cat 2)",
             data: [metrics.a25, metrics.a26],
             backgroundColor: AOF_COLOR,
             borderRadius: 6
@@ -691,7 +691,7 @@
       els.breachTableBody.innerHTML = rows.map((item) => {
         const isAof = item.category === "aof";
         const badgeClass = isAof ? "bg-amber-100 text-amber-900" : "bg-slate-100 text-slate-800";
-        const catLabel = isAof ? "Cat 2: AOF" : "Cat 1: Script";
+        const catLabel = isAof ? "Cat 2: AI-Led / AOF" : "Cat 1: Scripted";
         return `
           <tr class="cursor-pointer transition hover:bg-stone-50" data-id="${item.id}">
             <td class="px-4 py-3.5 font-semibold text-stone-900">

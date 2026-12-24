@@ -12,10 +12,12 @@ Let's take a look
 Now, people can easily interchangeably use the word breach and incident. 
 But going off of the Verizon Data Breach Report, their definition of a breach is the following 
 "An incident that results in confirmed disclosure, not just potential exposure." That's largely what we'll stick with. 
-Verizon analyzed 22,000 data breaches over the course of Nov 2024 – Oct 2025)
+Verizon analyzed 22,000 data breaches over the course of Nov 2024 – Oct 2025
 
 This gives us an idea of scale.
 
+
+Note: Since some breaches were heavily assisted with AI but still had human/attacker in the loop, some of these reports may have been included in the AI Operated / AOF category. I have tried to limit these where possible.
 
 ### Moving Around The Page
 
